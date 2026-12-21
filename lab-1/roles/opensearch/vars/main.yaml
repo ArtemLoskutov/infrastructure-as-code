@@ -1,0 +1,3 @@
+opensearch_repository_key_url: "https://artifacts.opensearch.org/publickeys/opensearch-release.pgp"
+opensearch_repository_url: "https://artifacts.opensearch.org/releases/bundle/opensearch/3.x/apt"
+opensearch_dashboards_repository_url: "https://artifacts.opensearch.org/releases/bundle/opensearch-dashboards/3.x/apt"

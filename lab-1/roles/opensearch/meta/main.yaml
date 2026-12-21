@@ -1,0 +1,10 @@
+galaxy_info:
+  role_name: opensearch
+  description: Install OpenSearch + Dashboards 3.8.0 on Ubuntu 24.04.
+  min_ansible_version: "2.15"
+  platforms:
+    - name: Ubuntu
+      versions:
+        - noble
+
+dependencies: []

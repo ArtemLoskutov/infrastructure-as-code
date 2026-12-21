@@ -1,0 +1,21 @@
+# Versions
+opensearch_version: "3.8.0"
+opensearch_dashboards_version: "{{ opensearch_version }}"
+
+# Cluster
+opensearch_cluster_name: "opensearch-lab"
+opensearch_node_name: "{{ inventory_hostname }}"
+
+# OpenSearch network
+opensearch_network_host: "127.0.0.1"
+opensearch_http_port: 9200
+opensearch_transport_port: 9300
+opensearch_api_host: "127.0.0.1"
+
+# OpenSearch Dashboards
+opensearch_dashboards_host: "0.0.0.0"
+opensearch_dashboards_port: 5601
+
+# Startup checks: up to 120 attempts with a 5-second delay (approximately 10 minutes)
+opensearch_api_retries: 120
+opensearch_api_delay: 5

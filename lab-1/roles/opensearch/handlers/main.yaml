@@ -1,0 +1,13 @@
+- name: Reload systemd
+  ansible.builtin.systemd_service:
+    daemon_reload: true
+
+- name: Restart OpenSearch
+  ansible.builtin.systemd_service:
+    name: opensearch
+    state: restarted
+
+- name: Restart OpenSearch Dashboards
+  ansible.builtin.systemd_service:
+    name: opensearch-dashboards
+    state: restarted

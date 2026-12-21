@@ -1,0 +1,8 @@
+# Server configuration
+server.host: "{{ opensearch_dashboards_host }}"
+server.port: {{ opensearch_dashboards_port }}
+server.name: "{{ opensearch_node_name }}"
+
+# OpenSearch connection
+opensearch.hosts:
+  - "http://{{ opensearch_api_host }}:{{ opensearch_http_port }}"
